@@ -89,7 +89,7 @@ export const HomePage = ({ setCurrentPage }) => {
                 <Phone className="text-amber-500" size={24} />
                 <div>
                   <p className="font-semibold">Telepon</p>
-                  <p className="text-sm text-gray-600">+62 812-3456-7890</p>
+                  <p className="text-sm text-gray-600">+6285171206615</p>
                 </div>
               </div>
               
@@ -97,7 +97,7 @@ export const HomePage = ({ setCurrentPage }) => {
                 <Mail className="text-amber-500" size={24} />
                 <div>
                   <p className="font-semibold">Email</p>
-                  <p className="text-sm text-gray-600">info@catsshoes.com</p>
+                  <p className="text-sm text-gray-600">hafidzashshafiawwaluddin@gmail.com</p>
                 </div>
               </div>
               
@@ -105,7 +105,7 @@ export const HomePage = ({ setCurrentPage }) => {
                 <MapPin className="text-amber-500" size={24} />
                 <div>
                   <p className="font-semibold">Lokasi</p>
-                  <p className="text-sm text-gray-600">Semarang, Indonesia</p>
+                  <p className="text-sm text-gray-600">Sumampir, Purwokerto, Indonesia</p>
                 </div>
               </div>
             </div>

@@ -1,7 +1,7 @@
 import { Phone, Mail, MapPin, Instagram, Facebook } from 'lucide-react';
 
 export const ContactPage = () => {
-    const whatsappNumber = "6281234567890";
+    const whatsappNumber = "6285171206615";
     const message = "Halo CatsShoes! Saya ingin bertanya tentang produk sepatu Anda.";
 
     const handleWhatsAppClick = () => {
@@ -30,7 +30,7 @@ export const ContactPage = () => {
                                 </div>
                                 <div>
                                     <h3 className="font-semibold text-lg mb-1">WhatsApp</h3>
-                                    <p className="text-gray-600">+62 812-3456-7890</p>
+                                    <p className="text-gray-600">+62 851-7120-6615</p>
                                     <p className="text-sm text-gray-500 mt-1">
                                         Senin - Sabtu: 09:00 - 20:00 WIB
                                     </p>
@@ -43,7 +43,7 @@ export const ContactPage = () => {
                                 </div>
                                 <div>
                                     <h3 className="font-semibold text-lg mb-1">Email</h3>
-                                    <p className="text-gray-600">info@catsshoes.com</p>
+                                    <p className="text-gray-600">hafidzashshafiawwaluddin@gmail.com</p>
                                     <p className="text-sm text-gray-500 mt-1">
                                         Respons dalam 24 jam
                                     </p>
@@ -57,9 +57,9 @@ export const ContactPage = () => {
                                 <div>
                                     <h3 className="font-semibold text-lg mb-1">Alamat Toko</h3>
                                     <p className="text-gray-600">
-                                        Jl. Pemuda No. 123<br />
-                                        Semarang Tengah<br />
-                                        Semarang, Jawa Tengah 50132
+                                        Jl. Camar 11-13<br />
+                                        Sumampir, Kec. Purwokerto Utara<br />
+                                        Purwokerto, Jawa Tengah 50132
                                     </p>
                                 </div>
                             </div>
@@ -70,7 +70,7 @@ export const ContactPage = () => {
                                 </div>
                                 <div>
                                     <h3 className="font-semibold text-lg mb-1">Media Sosial</h3>
-                                    <p className="text-gray-600">@catsshoes.official</p>
+                                    <p className="text-gray-600">@awwaluddinh</p>
                                     <div className="flex space-x-3 mt-2">
                                         <Instagram className="text-gray-600 hover:text-amber-600 cursor-pointer" size={20} />
                                         <Facebook className="text-gray-600 hover:text-amber-600 cursor-pointer" size={20} />
@@ -118,13 +118,13 @@ export const ContactPage = () => {
             <div className="mt-12 bg-white rounded-xl shadow-lg p-8">
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Kunjungi Toko Kami</h2>
                 <p className="text-gray-600 mb-6">
-                    Lihat dan coba langsung koleksi sepatu kami di toko fisik kami di Semarang
+                    Lihat dan coba langsung koleksi sepatu kami di toko fisik kami di Sumampir
                 </p>
                 <div className="bg-gradient-to-r from-slate-200 to-slate-300 h-64 rounded-lg flex items-center justify-center">
                     <div className="text-center">
                         <MapPin className="mx-auto mb-2 text-amber-600" size={48} />
                         <p className="text-slate-600 font-semibold">Peta Lokasi Toko</p>
-                        <p className="text-sm text-slate-500">Jl. Pemuda No. 123, Semarang</p>
+                        <p className="text-sm text-slate-500">Jl. Camar 11-13, Kadisari, Sumampir, Kec. Purwokerto Utara, Kabupaten Banyumas, Jawa Tengah 53127</p>
                     </div>
                 </div>
             </div>
